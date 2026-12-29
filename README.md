@@ -1,10 +1,19 @@
 # 🎓 Internship Application Tracker
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:080B16,100:26345C&height=180&section=header&text=INTERNSHIP%20TRACKER&fontSize=38&fontColor=E5C98B&fontAlignY=45&desc=YOUR%20CAREER%20JOURNEY%2C%20ORGANIZED&descSize=14&descColor=C9D1F0](https://capsule-render.vercel.app/api?type=rect\&color=0:080B16,100:26345C\&height=180\&section=header\&text=INTERNSHIP%20TRACKER\&fontSize=38\&fontColor=E5C98B\&fontAlignY=45\&desc=YOUR%20CAREER%20JOURNEY%2C%20ORGANIZED\&descSize=14\&descColor=C9D1F0)" width="100%" /> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B16,100:26345C&height=180&section=header&text=INTERNSHIP%20TRACKER&fontSize=38&fontColor=E5C98B&fontAlignY=45&desc=YOUR%20CAREER%20JOURNEY%2C%20ORGANIZED&descSize=14&descColor=C9D1F0" width="100%" />
+</p>
 
-\<p align="center">   \<strong>A simple and organized platform to manage internship applications, track progress, and stay on top of career opportunities.\</strong> \</p>
+<p align="center">
+  <strong>A simple and organized platform to manage internship applications, track progress, and stay on top of career opportunities.</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/HTML-CSS-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-CSS-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Completed-9B7CFF?style=for-the-badge](https://img.shields.io/badge/Status-Completed-9B7CFF?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML-CSS-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Completed-9B7CFF?style=for-the-badge" />
+</p>
 
 ---
 
@@ -31,30 +40,30 @@ It provides a centralized dashboard to manage applications, monitor progress, re
 
 ### 1. Dashboard
 
-\<img src="[https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker.png?raw=true](https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker.png?raw=true)" width="100%" alt="Internship Tracker Dashboard" />
+<img src="https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker.png?raw=true" width="100%" alt="Internship Tracker Dashboard" />
 
 ### 2. Application Management
 
-\<img src="[https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker1.png?raw=true](https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker1.png?raw=true)" width="100%" alt="Application Management" />
+<img src="https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker1.png?raw=true" width="100%" alt="Application Management" />
 
 ### 3. Application Tracking
 
-\<img src="[https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker2.png?raw=true](https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker2.png?raw=true)" width="100%" alt="Internship Application Tracking" />
+<img src="https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker2.png?raw=true" width="100%" alt="Internship Application Tracking" />
 
 ### 4. Company Finder
 
-\<img src="[https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker3.png?raw=true](https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker3.png?raw=true)" width="100%" alt="Company Finder" />
+<img src="https://github.com/Yasmeenkj/Internship-Application-Tracker/blob/main/internshiptracker3.png?raw=true" width="100%" alt="Company Finder" />
 
 ## 🛠️ Technology Stack
 
-| Technology         | Purpose                    |
-| ------------------ | -------------------------- |
-| Python             | Backend logic and server   |
-| SQLite             | Database management        |
-| HTML               | Web page structure         |
-| CSS                | User interface and styling |
-| JavaScript         | Client-side interactions   |
-| Python HTTP Server | Web server implementation  |
+| Technology | Purpose |
+|---|---|
+| Python | Backend logic and server |
+| SQLite | Database management |
+| HTML | Web page structure |
+| CSS | User interface and styling |
+| JavaScript | Client-side interactions |
+| Python HTTP Server | Web server implementation |
 
 ## 🏗️ Architecture Overview
 
@@ -88,15 +97,13 @@ It provides a centralized dashboard to manage applications, monitor progress, re
 ```text
 Internship-Application-Tracker/
 │
-├── app.py                  # Command-line application
-├── web.py                  # Web application and server
-├── applications.db         # SQLite database (created locally)
-│
+├── app.py
+├── web.py
+├── applications.db
 ├── internshiptracker.png
 ├── internshiptracker1.png
 ├── internshiptracker2.png
 ├── internshiptracker3.png
-│
 └── README.md
 ```
 
@@ -144,11 +151,11 @@ py app.py
 
 1. Register a new user account.
 2. Log in to the application.
-3. Add internship opportunities with company and role details.
-4. Update application statuses as progress changes.
+3. Add internship opportunities.
+4. Update application statuses.
 5. Monitor follow-up dates and deadlines.
 6. Explore company career-page searches.
-7. Export application records as CSV when needed.
+7. Export application records as CSV.
 
 ## 🔮 Future Enhancements
 
@@ -169,7 +176,6 @@ Aspiring AI/ML Engineer | Information Technology Student
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with curiosity, consistency, and a passion for technology. ✨\</strong>
-\</p>
-
+<p align="center">
+  <strong>Built with curiosity, consistency, and a passion for technology. ✨</strong>
+</p>
